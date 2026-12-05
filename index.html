@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>StudyMate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>StudyMate</h1>
+  <p>Plan your homework and exam revision.</p>
+  <form id="form">
+    <input id="title" placeholder="Task name" maxlength="80" required>
+    <input id="due" type="date" required>
+    <button>Add task</button>
+  </form>
+  <p id="count"></p>
+  <ul id="list"></ul>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
